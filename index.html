@@ -267,15 +267,16 @@
                   class="text-gray-700 hover:bg-gray-100 hover:text-gray-900 px-3 py-2 rounded-md text-[0.95rem] font-medium transition-colors duration-200 active:bg-gray-200"
                 >
                   Registration Details</button
-                ><button
-                  class="text-gray-700 hover:bg-gray-100 hover:text-gray-900 px-3 py-2 rounded-md text-[0.95rem] font-medium transition-colors duration-200 active:bg-gray-200"
-                >
-                  Conclave 2025</button
                 >
                 <button
                   class="text-gray-700 hover:bg-gray-100 hover:text-gray-900 px-3 py-2 rounded-md text-[0.95rem] font-medium transition-colors duration-200 active:bg-gray-200"
                 >
-                 <a href="committee.html" target="_blank" > Committee</a></button >
+                  Conclave 2025</button
+                >
+                <button id="committeeBtn"
+                  class="text-gray-700 hover:bg-gray-100 hover:text-gray-900 px-3 py-2 rounded-md text-[0.95rem] font-medium transition-colors duration-200 active:bg-gray-200"
+                >
+                 <a href="/committee.html"> Committee</a></button >
                 <button
                   class="text-gray-700 hover:bg-gray-100 hover:text-gray-900 px-3 py-2 rounded-md text-[0.95rem] font-medium transition-colors duration-200 active:bg-gray-200"
                 >
@@ -3258,6 +3259,13 @@
         1,
         'b:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","1",{"charSet":"utf-8"}],["$","title","2",{"children":"TCE - Research Conclave\' 26"}],["$","meta","3",{"name":"description","content":"Designed \u0026 Developed by Department of Computer Science and Business Systems"}],["$","link","4",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"16x16"}]]\n3:null\n',
       ]);
+
+      
     </script>
+    <script>
+document.getElementById('committeeBtn').onclick = function() {
+    window.location.href = 'committee.html';
+};
+</script>
   </body>
 </html>
